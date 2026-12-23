@@ -31,6 +31,11 @@ body{
     justify-content: center;
     align-items: center;
 }
+.box:hover{
+    background-color: red;
+    color: white;
+
+}
 .box1{
     background-color: blueviolet;
     border-radius: 50%;
@@ -67,7 +72,7 @@ body{
     color: white;
 }
 .box8{
-    background-color: tomato;
+    background-color: rgb(143, 54, 38);
 }
 .box9{
     background-color: springgreen;
