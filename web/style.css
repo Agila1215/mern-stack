@@ -1,3 +1,52 @@
-.blue-summa{
-    color: #07f;
+body{
+    margin: 0px;
+    padding: 0px;
+    height: 100vh;
+    width: 100vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+}
+.container{
+    width: 20rem;
+    height:20rem;
+}
+.login-form{
+    height: 100%;
+    width: 100%;
+    /* background-color: rgb(244, 243, 241); */
+   background: #DAE2F8;  /* fallback for old browsers */
+background: -webkit-linear-gradient(to right, #D6A4A4, #DAE2F8);  /* Chrome 10-25, Safari 5.1-6 */
+background: linear-gradient(to right, #D6A4A4, #DAE2F8); /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
+
+    box-shadow: 0px 4px 12px 0px rgba(0, 0, 0, 0.15);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 1rem;
+    border-radius: 5px;
+}
+.login-form-input{
+    height: 2rem;
+    border: none;
+    outline: none;
+    border-radius: 5px;
+    width: 93%;
+    background-color: rgb(230, 228, 228);
+    border-bottom: 2px solid transparent;
+}
+.login-form-input:focus{
+    border-bottom: 2px solid palevioletred;
+}
+.login-form-submit{
+    height: 2rem;
+    width: 95%;
+    background-color:palevioletred;
+    color: white;
+    border: none;
+    outline: none;
+    border-radius: 5px;
 }

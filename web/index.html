@@ -4,38 +4,20 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Document</title>
-    <style>
-        .hai{
-            color: rgb(147, 17, 60);
-        }
-        #hi{
-            color: rgb(11, 183, 126);
-            background-color: #70f;
-        }
-        body{
-            background-color: #010101;
-        }
-        *{
-            font-weight: bold;
-        }
-    </style>
     <link rel="stylesheet" href="./style.css" />
   </head>
   <body>
-    <h1 class="blue-summa">Harini</h1>
+    <div class="container">
+      <form class="login-form" onsubmit="login()">
 
-    <p style="color: brown">
-      Lorem ipsum dolor sit amet consectetur adipisicing elit. Beatae nobis,
-      deserunt odio laboriosam nesciunt non perferendis dolor deleniti! Rerum
-      cumque ad provident similique dolorum suscipit, ducimus vero pariatur
-      dolorem enim!
-    </p>
-
-    <h2 class="hai">How are You ?</h2>
-
-    <h3 id="hi">Welcome </h3>
+      <h1>LOGIN</h1>
+      <input type="email" name="email" id="email" placeholder="Email" class="login-form-input">
+      <input type="password" name="password" id="password" placeholder="Password" class="login-form-input">
+      <input type="submit" value="Login" class="login-form-submit">
+      </form>
+    </div>
+    
   </body>
-  <script>
-    alert("Hai")
-  </script>
+
+  <script src="./script.js" ></script>
 </html>
